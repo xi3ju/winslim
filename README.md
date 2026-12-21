@@ -1,6 +1,10 @@
 # WinSlim — Windows 10 / 11 Debloat & Tweaks Tool
 
-Current version: v10.6 (2026-12-06).
+Current documented version: v10.6 (2026-12-06).
+
+[PowerShell source](WinSlim.ps1)
+
+> **Safety note:** This utility changes Windows settings with administrator privileges. Review the local script first, back up important data, use a restore point and dry-run where supported. Avoid changes that weaken security protections or disable critical services. Performance improvements are not guaranteed. This documentation update did not execute or validate the tweaks.
 
 ## Contents
 - [Requirements](#requirements)
@@ -155,7 +159,6 @@ If something goes wrong, that file has the full record of the run, including cra
 ## Removing WinSlim
 
 WinSlim is a single `WinSlim.ps1` file with no install, so removing it is just deleting the file. To revert the changes it made first, use Undo Last Changes on the Home tab.
-
 
 
 ## Running WinSlim from the one-liner
