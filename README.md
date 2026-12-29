@@ -77,7 +77,7 @@ One-liner (using the raw URL from this repo):
 **Note:** the one-liner runs WinSlim immediately — download the file first if you want Preview before Run.
 
 ```powershell
-irm https://raw.githubusercontent.com/xi3ju/winslim/main/WinSlim.ps1 | iex
+irm https://raw.githubusercontent.com/vijuu03/winslim/main/WinSlim.ps1 | iex
 ```
 
 If the window doesn't open, check the latest log in `%TEMP%\WinSlim\` — v10.4 and later write the full error there instead of showing a one-line console error.
@@ -166,7 +166,7 @@ WinSlim is a single `WinSlim.ps1` file with no install, so removing it is just d
 You do not need to download a file first. Open PowerShell as Administrator (right-click PowerShell → Run as Administrator), then paste this one-liner and press Enter:
 
 ```powershell
-irm https://raw.githubusercontent.com/xi3ju/winslim/main/WinSlim.ps1 | iex
+irm https://raw.githubusercontent.com/vijuu03/winslim/main/WinSlim.ps1 | iex
 ```
 
 It downloads `WinSlim.ps1` and runs it directly. Before you run it, create a restore point, and run Preview first — Preview shows what WinSlim will change and asks before it makes any changes.
